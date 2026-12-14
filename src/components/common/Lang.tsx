@@ -10,6 +10,7 @@ import {
 	SUPPORTED_LANGUAGE_LOCALIZED,
 	locale2DayjsLocale,
 } from "@/lib/i18n";
+import "dayjs/locale/ar";
 import "dayjs/locale/zh-cn";
 
 interface Props {

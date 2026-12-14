@@ -1,0 +1,5 @@
+{
+  "powered_by": "مدعوم بواسطة",
+  "meilisearchJSInUse": "إصدار Meilisearch JS SDK المستخدم",
+  "meilisearchVersionTip": "يرجى الانتباه إلى توافق إصدار هذا الـ SDK مع إصدار مثيل Meilisearch الذي تستخدمه للحصول على أفضل تجربة"
+}

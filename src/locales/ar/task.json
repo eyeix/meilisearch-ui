@@ -1,0 +1,58 @@
+{
+	"duration": "المدة",
+	"enqueued_at": "وقت الإدراج في القائمة",
+	"started_at": "وقت البدء",
+	"finished_at": "وقت الانتهاء",
+	"received_documents": "المستندات المستلمة",
+	"search": {
+		"placeholder": "بحث في المهام"
+	},
+	"filter": {
+		"index": {
+			"placeholder": "تصفية بمعرّف الفهرس"
+		},
+		"enqueuedAt": {
+			"label": "وقت الإدراج في القائمة"
+		},
+		"type": {
+			"placeholder": "تصفية بنوع المهمة"
+		},
+		"status": {
+			"placeholder": "تصفية بحالة المهمة"
+		}
+	},
+	"type": {
+		"documentAdditionOrUpdate": "إضافة مستند أو تحديثه",
+		"documentDeletion": "حذف مستند",
+		"dumpCreation": "إنشاء نسخة dump",
+		"indexCreation": "إنشاء فهرس",
+		"indexDeletion": "حذف فهرس",
+		"indexSwap": "تبديل الفهارس",
+		"indexUpdate": "تحديث فهرس",
+		"settingsUpdate": "تحديث الإعدادات",
+		"snapshotCreation": "إنشاء لقطة",
+		"taskCancelation": "إلغاء مهمة",
+		"taskDeletion": "حذف مهمة"
+	},
+	"status": {
+		"succeeded": "✅ ناجحة",
+		"processing": "⚡ قيد المعالجة",
+		"failed": "❌ فاشلة",
+		"enqueued": "🔀 في القائمة",
+		"canceled": "🚫 ملغاة"
+	},
+	"detail": {
+		"title": "تفاصيل المهمة"
+	},
+	"total": "الإجمالي: {{count}}",
+	"empty": "لا توجد مهام",
+	"cancel": {
+		"button": "إلغاء",
+		"confirm_title": "إلغاء المهمة",
+		"confirm_content": "هل أنت متأكد من رغبتك في إلغاء المهمة #{{uid}}؟ لا يمكن التراجع عن هذا الإجراء.",
+		"success": "تم إرسال طلب إلغاء المهمة",
+		"error": "فشل إلغاء المهمة: {{error}}"
+	},
+	"actions": "الإجراءات",
+	"indexes": "الفهارس"
+}
