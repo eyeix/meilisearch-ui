@@ -4,11 +4,12 @@ import resourcesToBackend from "i18next-resources-to-backend";
 import { initReactI18next } from "react-i18next";
 import { useAppStore } from "@/store";
 
-export const SUPPORTED_LANGUAGES = ["en", "zh"] as const;
+export const SUPPORTED_LANGUAGES = ["en", "zh", "ar"] as const;
 export type SUPPORTED_LANGUAGE = (typeof SUPPORTED_LANGUAGES)[number];
 export enum SUPPORTED_LANGUAGE_LOCALIZED {
 	en = "EN",
 	zh = "中文",
+	ar = "العربية",
 }
 export const NAMESPACES = [
 	"common",
@@ -100,6 +101,8 @@ export const locale2DayjsLocale = (lang?: SUPPORTED_LANGUAGE) => {
 	switch (lang) {
 		case "zh":
 			return "zh-CN";
+		case "ar":
+			return "ar";
 		default:
 			return "en";
 	}

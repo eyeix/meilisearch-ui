@@ -1,0 +1,14 @@
+{
+  "clipboard_json_pasted": "تم لصق JSON من الحافظة",
+  "title": "رفع المستندات إلى الفهرس",
+  "input_by_editor": "الإدخال عبر المحرر",
+  "manually_type_in": "الكتابة يدويًا",
+  "click_to_paste_clipboard_content_if_it_is_valid_json": "انقر للصق محتوى الحافظة (إذا كان JSON صالحًا)",
+  "import_json_file": "استيراد ملف json",
+  "for_large_documents": "للمستندات الكبيرة",
+  "release_to_upload_documents": "أفلت لرفع المستندات",
+  "drag_and_drop_a_file_here": "اسحب وأفلت ملف {{- type}} هنا",
+  "browse_file": "تصفح الملف",
+  "documents_json_array_requirement": "يجب أن تكون المستندات المضافة مصفوفة JSON طولها أكبر من 0",
+  "invalid_json_string": "نص JSON غير صالح"
+}
